@@ -1,7 +1,11 @@
+app_id = driftkart
 name = Drift Kart
 name_zh_cn = 漂移卡丁车
 name_zh_tw = 漂移卡丁車
 name_en = Drift Kart
+kind = app
+category = game
+catalog_scope = community
 version = 2.7.1
 entry = main.lua
 description = Drift Kart · 10 tracks / 5 karts · 256×192

@@ -25,7 +25,7 @@ Use HoloCubic ESP32-S3 firmware with support for native dynamic modules, PSRAM, 
     └── s3kart.so
 ```
 
-**Upgrading** — Reuse the existing app folder to avoid duplicate icons. Keep `garage.dat` to preserve your garage selections and fastest laps. The four installation files total 915,985 bytes and include the renderer. You can leave the development libraries and headers on your computer.
+**Upgrading** — Reuse the existing app folder to avoid duplicate icons. Keep `garage.dat` to preserve your garage selections and fastest laps. The four installation files total 916,057 bytes and include the renderer. You can leave the development libraries and headers on your computer.
 
 **Language** — At launch, the game reads `language` from `/sd/apps/settings.json`. It also accepts `locale` and `lang`. Chinese locales use Simplified Chinese. All other locales use English. If the setting is missing or the file is unreadable, the game defaults to Chinese. Reopen the game after changing the system language.
 
@@ -93,7 +93,7 @@ For v2.7.1, desktop preview checks covered 42 scenes per language, including eve
     └── s3kart.so
 ```
 
-升级时沿用原有应用目录，保留 `garage.dat`，避免生成重复图标或丢失车库选择与最快单圈。四个安装文件共 915,985 字节，已经包含渲染器。无需复制开发用的静态库或头文件。
+升级时沿用原有应用目录，保留 `garage.dat`，避免生成重复图标或丢失车库选择与最快单圈。四个安装文件共 916,057 字节，已经包含渲染器。无需复制开发用的静态库或头文件。
 
 启动时读取 `/sd/apps/settings.json` 的 `language`，兼容 `locale`、`lang`。中文地区使用简体中文界面，其他语言使用英文。未配置或设置文件不可读时默认中文。更改系统语言后重新打开游戏。
 
