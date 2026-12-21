@@ -8,6 +8,7 @@ category = game
 catalog_scope = community
 version = 2.7.1
 entry = main.lua
+icon = main.png
 description = Drift Kart · 10 tracks / 5 karts · 256×192
 description_zh_cn = 漂移卡丁车 · 10 条赛道 / 5 款赛车 · 256×192
 description_en = Drift Kart · 10 tracks / 5 karts · 256×192
